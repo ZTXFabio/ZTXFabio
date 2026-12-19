@@ -8,6 +8,8 @@
 
 Construindo projetos, aprendendo na prática e evoluindo um código de cada vez.
 
+[![Me conheça melhor](./assets/me-conheca-melhor.svg)](https://ztxfabio.github.io/portfolio-fabio/)
+
 [![GitHub](https://img.shields.io/badge/GitHub-ZTXFabio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZTXFabio)
 ![Dev](https://img.shields.io/badge/DEV-IN_PROGRESS-E53935?style=for-the-badge)
 
