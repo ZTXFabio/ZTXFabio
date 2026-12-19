@@ -4,11 +4,12 @@
 
 # Olá! Eu sou o Fabio 👋
 
-### Estudante de programação | Desenvolvedor em formação
+### <span style="color:#E53935">Estudante de programação | Desenvolvedor em formação</span>
 
 Construindo projetos, aprendendo na prática e evoluindo um código de cada vez.
 
-[![GitHub](https://img.shields.io/badge/GitHub-ZTXFabio-181717?style=for-the-badge&logo=github)](https://github.com/ZTXFabio)
+[![GitHub](https://img.shields.io/badge/GitHub-ZTXFabio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZTXFabio)
+![Dev](https://img.shields.io/badge/DEV-IN_PROGRESS-E53935?style=for-the-badge)
 
 </div>
 
@@ -25,12 +26,12 @@ Construindo projetos, aprendendo na prática e evoluindo um código de cada vez.
 
 <div align="center">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E53935?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-E53935?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-E53935?style=for-the-badge&logo=javascript&logoColor=white)
+![Git](https://img.shields.io/badge/Git-E53935?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-E53935?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
 
@@ -52,9 +53,9 @@ Projeto em Java para praticar lógica de programação, entrada de dados e geren
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ZTXFabio&show_icons=true&theme=dark&hide_border=true&title_color=E53935&icon_color=E53935)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ZTXFabio&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=E53935&icon_color=E53935&text_color=FFFFFF)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ZTXFabio&layout=compact&theme=dark&hide_border=true&title_color=E53935)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ZTXFabio&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=E53935&text_color=FFFFFF)
 
 </div>
 
@@ -64,8 +65,8 @@ Projeto em Java para praticar lógica de programação, entrada de dados e geren
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabio-junior-000078402/)
-[![Instagram](https://img.shields.io/badge/Instagram-@fabioc__dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fabioc_dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-E53935?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabio-junior-000078402/)
+[![Instagram](https://img.shields.io/badge/Instagram-@fabioc__dev-181717?style=for-the-badge&logo=instagram&logoColor=E53935)](https://www.instagram.com/fabioc_dev/)
 
 </div>
 
@@ -73,6 +74,6 @@ Projeto em Java para praticar lógica de programação, entrada de dados e geren
 
 <div align="center">
 
-### Sempre aprendendo. Sempre construindo. 🔴
+### <span style="color:#E53935">Sempre aprendendo. Sempre construindo.</span> 🔴
 
 </div>
