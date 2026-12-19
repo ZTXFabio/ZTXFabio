@@ -60,6 +60,17 @@ Projeto em Java para praticar lógica de programação, entrada de dados e geren
 
 ---
 
+## 📫 Contato
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabio-junior-000078402/)
+[![Instagram](https://img.shields.io/badge/Instagram-@fabioc__dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fabioc_dev/)
+
+</div>
+
+---
+
 <div align="center">
 
 ### Sempre aprendendo. Sempre construindo. 🔴
