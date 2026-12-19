@@ -39,6 +39,11 @@ Construindo projetos, aprendendo na prática e evoluindo um código de cada vez.
 
 ## 🚀 Projetos em destaque
 
+### [Kart Racing](https://github.com/ZTXFabio/Jogo-de-Kart)
+Jogo de corrida de kart desenvolvido para navegador, com pista, controles de direção, sistema de voltas, pontuação e cronômetro.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
 ### [JARVIS BR](https://github.com/ZTXFabio/JarvisBR)
 Assistente virtual desenvolvido em Python, com reconhecimento de voz em português e respostas por síntese de voz.
 
