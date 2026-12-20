@@ -39,6 +39,13 @@ Construindo projetos, aprendendo na prática e evoluindo um código de cada vez.
 
 ## 🚀 Projetos em destaque
 
+### [Portfólio pessoal](https://ztxfabio.github.io/portfolio-fabio/)
+Meu espaço pessoal para apresentar minha trajetória na programação, meus conhecimentos, projetos e evolução como desenvolvedor.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+[Repositório](https://github.com/ZTXFabio/portfolio-fabio) · [Acessar site](https://ztxfabio.github.io/portfolio-fabio/)
+
 ### [Kart Racing](https://github.com/ZTXFabio/Jogo-de-Kart)
 Jogo de corrida de kart desenvolvido para navegador, com pista, controles de direção, sistema de voltas, pontuação e cronômetro.
 
